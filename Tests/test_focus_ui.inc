@@ -35,7 +35,7 @@ static void test_focus_ui(void)
        One contiguous raise must finish; an idle timer must not start another wave. */
     music_pointer((p.x1+p.x2)/2,(p.y1+p.y2)/2,true);music_pointer(0,0,false);
     {unsigned raises=0;bool was_raised=false;
-     uint16_t arm_color=pet_palette[1][1];
+     const uint16_t arm_color=0x6314U; /* Public robot sprite color in the second form. */
      for(unsigned sample=0;sample<70;sample++) {
         unsigned marked=0;app_ui_desktop_poll();render();
         for(int y=p.y1+56;y<p.y1+68;y++)for(int x=p.x1+77;x<p.x1+81;x++)
