@@ -12,6 +12,15 @@ LoRa Terminal 由一块 STM32F427 手持终端和一块普中 STM32F407 配套�
 | SD 更新 | 签名包写入非活动槽，重启后确认运行版本和槽位 | 已实测 |
 | LoRa OTA | 无线传输签名包，主终端完成检查和安装 | 完整无线升级尚待实板验收 |
 
+## 实板演示
+
+| 主终端界面（约 30 秒） | 开机流程（约 14 秒） |
+| --- | --- |
+| [![主终端界面预览](Docs/Media/handheld-ui.jpg)](Docs/Media/handheld-ui.mp4) | [![主终端启动预览](Docs/Media/handheld-startup.jpg)](Docs/Media/handheld-startup.mp4) |
+| [观看界面演示](Docs/Media/handheld-ui.mp4)。展示应用列表、触控板、数字键盘、计算器、小游戏和更新页面。 | [观看开机演示](Docs/Media/handheld-startup.mp4)。展示启动进度和进入应用首页。 |
+
+两段均为静音的实板演示。视频中的更新页面展示操作入口，完整 LoRa OTA 的验收状态见[更新指南](Docs/OTA.md)。
+
 ## 从哪里开始
 
 1. 查阅[构建指南](Docs/BUILD.md)，选择与你的硬件对应的 Keil 工程。

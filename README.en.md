@@ -12,6 +12,15 @@ LoRa Terminal pairs an STM32F427 handheld with a Puzhong STM32F407 companion boa
 | SD updates | Install a signed package to the inactive slot and confirm the version and slot after boot | Verified on hardware |
 | LoRa OTA | Send a signed package over the radio and use the handheld update workflow | Full wireless update still pending hardware acceptance |
 
+## Hardware demos
+
+| Handheld interface (about 30 seconds) | Startup sequence (about 14 seconds) |
+| --- | --- |
+| [![Handheld interface preview](Docs/Media/handheld-ui.jpg)](Docs/Media/handheld-ui.mp4) | [![Handheld startup preview](Docs/Media/handheld-startup.jpg)](Docs/Media/handheld-startup.mp4) |
+| [Watch the interface demo](Docs/Media/handheld-ui.mp4) for the app launcher, touchpad, numeric keypad, calculator, mini-game, and update screen. | [Watch the startup demo](Docs/Media/handheld-startup.mp4) for the boot progress and transition to the app launcher. |
+
+Both clips are silent hardware demonstrations. The update screen shows the available controls. See the [update guide](Docs/OTA.en.md) for the LoRa OTA validation status.
+
 ## Getting started
 
 1. Use the [build guide](Docs/BUILD.en.md) to select the Keil project for your hardware.
