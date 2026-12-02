@@ -1,29 +1,38 @@
-# 构建与验证
+# 构建与测试
 
-目标构建使用 Keil MDK 和 ARMCC5。主机验证使用 Python 3 与 GCC。脚本默认路径见各构建文件，移植时按本地环境调整。Keil 中分别打开主终端及普中板工程即可查看对应的源码和链接配置。
+中文 · [English](BUILD.en.md) · [返回 README](../README.md)
 
-- 主终端界面测试运行 `python Tools/test_ui.py`。
-- 普中板配置、协议、存储、界面和播放器测试运行 `python Receiver_F407/Tools/test_virtual.py`。
-- 普中板构建运行 `python Receiver_F407/Tools/build.py`。该脚本校验 HEX 与 BIN 的一致性。
-- 串口脚本依赖 pyserial。多设备环境可设置 `LORA_BOARD_SERIAL` 指定序列号。SD 升级工具通过 `Tools/SdCardUpgrade/UpgradeTools/config.example.json` 配置本机路径。
-- `python Tools/prepare_sd.py` 在工程内准备 SD 字库文件。使用前将字库复制到卡上的 `fonts` 目录。
+## 环境
 
-## E32 接线
+固件使用 Windows 上的 Keil MDK、ARMCC5 和 `fromelf`。多处脚本默认从 `D:/Keil_v5` 调用 Keil。安装位置不同时，调整相应脚本中的路径。Bootloader 脚本可通过 `--toolchain <ARMCC/bin>` 指定编译器目录。
 
-先断电，按信号和编号接线。接好天线后再上电。表中的 J3 指主终端 LoRa 接口，和普中板电源 J3 是两个不同的接口。
+主机测试使用 Python 3 和 GCC，运行前确认 `gcc` 可从 PATH 找到。串口脚本需要 `pyserial`。有多台设备时可设置 `LORA_BOARD_SERIAL`，工具会按该序列号筛选。
 
-| E32-433T20D | 主终端 J3 | 普中 F407 |
+## 选择构建目标
+
+从仓库根目录运行以下命令。也可以在 Keil 中直接打开对应工程。
+
+| 目标 | 命令 | 用途 |
 | --- | --- | --- |
-| 1 M0 | 7 | PF3，P1-14 |
-| 2 M1 | 6 | PF4，P1-13 |
-| 3 RXD | 5 | PB10，P1-53 |
-| 4 TXD | 4 | PB11，P2-54 |
-| 5 AUX | 3 | PF5，P1-16 |
-| 6 VCC | 2 | 5 V，普中 J3-6 |
-| 7 GND | 1 | GND，普中 J3-5 |
+| STM32F427 开发镜像 | `python Tools/build_firmware.py --rebuild` | 开发调试，链接至 `0x08000000` |
+| STM32F407 普中板 | `python Receiver_F407/Tools/build.py` | 配套站固件，脚本对比 HEX、BIN 和向量表 |
+| STM32F427 Bootloader | `python Tools/build_bootloader.py` | 面向已有签名信任配置的 A/B 启动流程 |
+| STM32F427 A/B 应用 | `python Tools/build_slots.py` | 按两个地址分别链接的未签名镜像 |
 
-主终端 J3 与 E32 的针序相反。普中板取下 P10 跳线以隔离板载串口外设。两块板分别供电。
+普中板输出在 `Receiver_F407/MDK-ARM/Output/`，A/B 应用输出在 `Build/Slots/`。开发 HEX 只适用于开发镜像布局，直接烧到已有 A/B Bootloader 的主终端会覆盖启动区。升级现有设备请按[更新指南](OTA.md)制作对应槽位的签名包。
 
-普中固件的 UART1 控制台使用 115200 8N1。`SEND` 发送 SD 卡根目录的 `SEND.WAV`，`SENDOTA` 发送根目录的 `UPDATE.LTU`，主终端须先打开相应接收窗口。
+## 主机测试
 
-实板已验证双向文字和 ACK，以及双向 WAV 文件传输。接收端完成 CRC 与 SD 卡提交后才确认结束。LoRa 语音是收完文件再播放。完整 LoRa OTA 的验签、安装、启动确认仍待实板验证。
+```powershell
+python Tools/test_host.py
+python Tools/test_ui.py
+python Receiver_F407/Tools/test_virtual.py
+```
+
+主终端测试覆盖服务逻辑与 LVGL 交互。普中板虚拟测试覆盖 E32 配置、无线帧、重发与重复块、FatFS、播放器和触摸界面。编译或主机测试通过后，按[实板流程](USAGE.md)确认接口、电平、无线收发和音频。
+
+## SD 卡和电脑工具
+
+- `python Tools/prepare_sd.py` 生成 SD 字库目录。将生成的 `fonts/` 复制到卡根目录。
+- SD 升级辅助脚本的示例配置为 [config.example.json](../Tools/SdCardUpgrade/UpgradeTools/config.example.json)。在本机复制为同目录下的 `config.json`，再填写工程和 Python 路径。
+- USB 屏幕工具入口为 [remote_panel.py](../Tools/RemotePanel/remote_panel.py)，可用 `--help` 查看串口、截图和命令选项。
