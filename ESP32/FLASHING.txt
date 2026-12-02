@@ -1,0 +1,32 @@
+ESP32-C3-MINI-1-H4X（4 MB）配套 ESP-AT 4.1.1.0
+
+2026-11-02补充：主程序v38已加入专用STM32 USB下载通道，详见本目录
+《STM32_USB下载说明.txt》。J13插回、外接CH340信号线断开，使用Tools/esp_via_stm32.py。
+这不是透明串口，不能直接把COM18交给原版下载工具。下述步骤仍为旧USB-UART方法。
+本次ROM握手无返回，未擦除/写入ESP，不能将通道安装成功当作AT烧录成功。
+
+本目录镜像从原工程原样迁入，SHA256 见 manifest.json；未执行实板烧录。
+镜像 UART0: TX GPIO21, RX GPIO20, 115200 8N1，无硬件流控。
+CA 槽0包含 public_roots.crt；STM32 启用 CA、主机名、SNI 验证。
+
+1. STM32 新固件运行后，在 Net 页面点 ESP flashing mode (10 min)，
+   或通过 STM32 USB CDC 发送大写命令 ESP FLASH 加换行。
+   此时 ESP EN 保持有效，STM32 停止 Wi-Fi UART/AT 和自动重连，禁止自动休眠。
+2. 按当前 PCB 丝印核对插座。原 RevD J7 定义：1=3V3、2=GND、
+   3=ESP_RXD/GPIO20、4=ESP_TXD/GPIO21、5=EN、6=BOOT/GPIO9。
+   PCB 已经调整过，必须先按最终原理图确认这些编号；信号名为准。
+3. 拔 J13 跳帽，隔离 STM32 TX。3.3V 电平 USB-UART 的 TX 接 ESP_RX，
+   RX 接 ESP_TX，GND 共地；板子自行供电时不要再接适配器电源。
+4. 按住 ESP BOOT，复位 EN，再松 BOOT；进入 ESP ROM 下载模式。
+5. Espressif Flash Download Tool: ESP32-C3 / 4MB / DIO / 40MHz。
+   ESP32C3_RevD_AT_4.1.1.bin 写入 0x0。不要选 STM32 的 CDC 串口。
+6. 烧录后移除适配器，恢复 J13，先点 Wi-Fi off 再 on，重新连接网络。
+   维护模式最长10分钟，到期关闭 ESP；长时间烧录请在到期前重新启用维护模式。
+
+日常问答无需电脑：设备 Wi-Fi -> 硅基流动语音识别 -> 文字确认 -> DeepSeek。
+需要用户自己的两个服务密钥；默认密钥只在RAM中，请求结束清除服务副本；用户明确保存的密钥另存于SD个人记录（明文）。
+联网、TLS时间和实机服务仍需要装机验证。镜像没有启用芯片加密或读写保护。
+
+vendor 保留修改脚本和供应商声明，未复制旧工程 work 内的示例密钥中间文件。
+复现命令（在本项目独立工作目录中）：
+python ../vendor/at.py modify_bin --uart_num 0 --baud 115200 --tx_pin 21 --rx_pin 20 --cts_pin -1 --rts_pin -1 --client_ca0 ../certificates/public_roots.crt --input ../vendor/factory_MINI-1.bin --output ../ESP32C3_RevD_AT_4.1.1.bin

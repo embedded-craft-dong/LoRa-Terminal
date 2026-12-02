@@ -1,0 +1,23 @@
+; A/B candidate image. Requires signed metadata and the matching bootloader.
+; DMA buffers, RTOS heap and task stacks MUST remain in the 192 KiB DMA SRAM.
+; LVGL heap and CPU-only personal journal records use CCM. DMA requests copy to SRAM.
+LR_FLASH 0x08120000 0x000DFF00 {
+  ER_FLASH 0x08120000 0x000DFF00 {
+    *.o (RESET, +First)
+    *(InRoot$$Sections)
+    .ANY (+RO)
+    .ANY (+XO)
+  }
+  RW_CCM_UI 0x10000000 0x00010000 {
+    * (.ccm_radio) ; CPU E32 configuration and snapshot; UART copies into SRAM.
+    * (.ccm_esp_bridge) ; CPU mailbox only; UART DMA uses existing SRAM buffers.
+    lv_mem.o (+RW +ZI)
+    app_personal_service.o (+RW +ZI)
+    app_audio_denoise.o (+RW +ZI) ; CPU-only processing metadata.
+    app_mp3_decoder.o (+RW +ZI) ; CPU-only decoder state, scratch and PCM; DMA copies into SRAM.
+    app_ui_measure.o (+RW +ZI) ; CPU-only UI state; export requests copy into SRAM mailboxes.
+  }
+  RW_DMA_SRAM 0x20000000 0x00030000 {
+    .ANY (+RW +ZI)
+  }
+}

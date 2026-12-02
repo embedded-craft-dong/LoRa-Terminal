@@ -1,0 +1,584 @@
+[
+  {
+    "path": "App\\Inc\\board_rev_d.h",
+    "sha256": "44ae5976df4e0736d7a682922528acaa9314e53aaf1195976ae6963afac8d8fb",
+    "bytes": 1772,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_app.h",
+    "sha256": "9a3ddb674f1f9abecc8db23b0bdb06687285fecd269e3101c20a5752fe90d1d6",
+    "bytes": 1601,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_audio.h",
+    "sha256": "900d26c5165683668a69940fe3d1bfbe8bb61ddbedbe754f4c62bb8946ca7847",
+    "bytes": 684,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_comfort.h",
+    "sha256": "e78b1af020a1e7f8854992b663b9716101952fe9e37c3839668c370350ba6620",
+    "bytes": 1323,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_comfort_ui.h",
+    "sha256": "a26e33a7a2d7178cd0b8a23633d51c297283e1a023e8ca6c4fe22ea5125cdf2b",
+    "bytes": 247,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_diagnostics.h",
+    "sha256": "b88ba5d2dcda1e2fd5de626cfc1084a8334f96e6350d4d2e76115c063058aa3d",
+    "bytes": 496,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_digits.h",
+    "sha256": "e07447c4aa68a9c41b0bbb383221ef8306c0f965068ed38572c4a16880290b95",
+    "bytes": 155,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_extra_ui.h",
+    "sha256": "c454b29c43553a0b052f974e25a6c6cf80b4eb5f856b49d5d422fc8ca9bce2f3",
+    "bytes": 269,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_font.h",
+    "sha256": "bad595a14cd47c580f29845d037bfbfd221dafae871d008adeda6e1acb297da4",
+    "bytes": 111,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_hid.h",
+    "sha256": "b66dd4eabfad439b030d9daea6662a2cbed2844633b25628563c9d8da6a06c64",
+    "bytes": 429,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_hub.h",
+    "sha256": "04019cac4553e5ea8dbebb44e9f42531471fea5ae6baeb22867d0cd026d08199",
+    "bytes": 1581,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_keyboard.h",
+    "sha256": "12de8da2ca600782e16b27a055c6847bffa2bf6abaac74a028893ba23a0e7caa",
+    "bytes": 159,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_life.h",
+    "sha256": "7db78129238711a219b158775814248e068bdcd6f88ae1a7b0501c7286b90b2c",
+    "bytes": 920,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_life_ui.h",
+    "sha256": "4e857ce7e2e12e54cae7458bef8f035912767bca0d954c7a4742186df1396b2e",
+    "bytes": 229,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_measure.h",
+    "sha256": "f4f7d908d232a4acb592bc37df15b9e3ab4f1651cace5162a1143997503ea7e0",
+    "bytes": 316,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_network.h",
+    "sha256": "b53c245892b776da09eb783d01f3165d74882f9b856ac507f709bde7eb73d4e7",
+    "bytes": 1053,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_power.h",
+    "sha256": "2c8da5cefb6147afbbffe90d7ca734d7159812bf5faf9a211d0121f018b3adde",
+    "bytes": 320,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_reader.h",
+    "sha256": "cf8342420f52abbce6d3cdbfa4ab9c395a5e6b04357c9b7cd2642b8afc5b309a",
+    "bytes": 189,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_settings.h",
+    "sha256": "2fab3982ed14da3226708cc4b86fa46bd3097a94a0e3fff86f6bb0dc6532d4b0",
+    "bytes": 690,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_studio.h",
+    "sha256": "debb1aafcdab1f3cff5ed1fe9342864ab2ce99ce913e29074520b937a9559a5e",
+    "bytes": 210,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_transfer.h",
+    "sha256": "35248cb5b39b059a87a15bd0ae97d34fee50233a43be9de802e5c0f6c452c3c8",
+    "bytes": 586,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_update.h",
+    "sha256": "6070c1582434390023d12e07c6f03111a5979735a01f4c3d24eff4b0078d68e8",
+    "bytes": 541,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_usb.h",
+    "sha256": "f040ac81093e34ab670972867b2ce8019ea5faa9579d2b2d5493ca969b0a85cd",
+    "bytes": 203,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Inc\\terminal_weather.h",
+    "sha256": "ea204787c590128ad284120fd085efbf9dcff6e7b26dc14d93b40bbd92b31e6d",
+    "bytes": 1090,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\product.sct",
+    "sha256": "39339f5c9c3dd680697826d0e447cd57d6d6393814c7f62df0abbc708ca342cc",
+    "bytes": 335,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\product_b.sct",
+    "sha256": "12a0218fcd1ad2f6b6c9a85fe1c9c373c057d103b96486ca6980bfcc8ccc1420",
+    "bytes": 321,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\ScreenDriver\\Inc\\ft6336_dma.h",
+    "sha256": "7c0dd357f5979538018c6bc3c86ea8ab66a58689e08eea827ead758ccf2363fb",
+    "bytes": 1007,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\ScreenDriver\\Inc\\ili9341_dma.h",
+    "sha256": "17b090a4e85ffb79d90d6acd39f3e8d7b8d487b1e22cbcf43ca8d7c7385e0ba4",
+    "bytes": 3533,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\ScreenDriver\\Inc\\screen_bus.h",
+    "sha256": "a6969d440349478dbd9fbcc82a479b2aef3b9d3136620a66743cc32e1a952977",
+    "bytes": 2366,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\ScreenDriver\\Inc\\screen_config.h",
+    "sha256": "83db17bf007bc9bb91c2416abae531eb5ea90b82596a662c10bed77bf6b65e41",
+    "bytes": 890,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\ScreenDriver\\Src\\ft6336_dma.c",
+    "sha256": "aca37dfa3534c8820a0d17cb04216ac15dffc364443205e3d692f63165679df6",
+    "bytes": 2511,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\ScreenDriver\\Src\\ili9341_dma.c",
+    "sha256": "0cbef78dbbdc6dc138cb4cf59556209426e70ad9b435040ebe366db947ad7a63",
+    "bytes": 13954,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\ScreenDriver\\Src\\screen_bus.c",
+    "sha256": "c97b43badabd1e558b2a5158b79003c9896e4b732e6c389b4513a4781b0da991",
+    "bytes": 9835,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\board_rev_d.c",
+    "sha256": "68273718cd2e54971c48cb2c6f8b9f50e889abe1eddb1ec07730089b986f4b2e",
+    "bytes": 13855,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_app.c",
+    "sha256": "901018ea832a019b0b156e4d9d5a800de17df7bd5725d1ce89bf5d0c1873ce94",
+    "bytes": 10144,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_audio.c",
+    "sha256": "3b6fdbf91531671bdbd30e892dc24f05e2cf00e0685c758ffb839ceaa9f0ce02",
+    "bytes": 15832,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_comfort.c",
+    "sha256": "ffe2fc8f5cca784796dfff4720b445324fff1adcf1f0cfef2748730a780357e9",
+    "bytes": 10309,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_comfort_ui.c",
+    "sha256": "810c1b82cae7b8732595b135c83fcc002db8eba5e4f39748d42bfa47b36a9f2e",
+    "bytes": 14943,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_diagnostics.c",
+    "sha256": "9f1a7857a7b6b50173db40dc623c016729081151a756689bc0619367aa67e900",
+    "bytes": 3424,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_digits.c",
+    "sha256": "e58212d99ed1b28afe6f5284083a605a8aa6d54b0bec783ea2273e9cd1bb3bd5",
+    "bytes": 5728,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_extra_ui.c",
+    "sha256": "7e86fd7fd33f72a830a6d33b48ed88fd899037adfe323236117095b08840b663",
+    "bytes": 22153,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_font.c",
+    "sha256": "c30dcaaf70fc9c1eee524a82e5020100ca857798e239c496bf0de0a7ca9cb4c4",
+    "bytes": 2486,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_hid.c",
+    "sha256": "32e29cfe70b5043d3a85731d50b889f79f4b9c43140486360d62860bfff3f3bd",
+    "bytes": 8348,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_hub.c",
+    "sha256": "a42c355a8330ee15424e7a4eae15b732f3893170841871d0a820e5260e1c9e75",
+    "bytes": 32667,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_keyboard.c",
+    "sha256": "23ee175c2df8e4cc1acb60b5b3c96a312a3808baead812ea7b4b8924b26afebf",
+    "bytes": 6238,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_life.c",
+    "sha256": "0599faca760057be01fccc4417f603509c86755df5a3d018691375df9aae3f29",
+    "bytes": 10786,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_life_ui.c",
+    "sha256": "7acb47f510416667ca74112ae598be83d486cc2fdcac38e2014f6c820c85fd5a",
+    "bytes": 16143,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_links.c",
+    "sha256": "2a436d3af419b8184923a21b726ee71af043bda378b5463080b486ac53bb327d",
+    "bytes": 4821,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_measure.c",
+    "sha256": "1542a8a21bdc4f0852135a504b6864033633a81bd48fca32798db07ecdf2982f",
+    "bytes": 6195,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_network.c",
+    "sha256": "17b550cb4a3589b7c7338b0b63c2903b7afac8b24a80256a0b975e8af98735a2",
+    "bytes": 26600,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_power.c",
+    "sha256": "f16662ef5afe1468703ba3e27259d3d9d4b093d5092f9c89b12fdbfa4aa18615",
+    "bytes": 7177,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_reader.c",
+    "sha256": "0a6e12693598c240abd02833449cfa433ef0cd28ca77d7ebcc4f31443a7e60e2",
+    "bytes": 1052,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_sensors.c",
+    "sha256": "452963d97bf97ecc0118f8a46bb9cfc205405e6acd8e5f8e6bb41c70fbf50756",
+    "bytes": 4947,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_settings.c",
+    "sha256": "f44d8a37597b652de5e402173e80357644657268d50c67a0a161ec24b326c86b",
+    "bytes": 5182,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_storage.c",
+    "sha256": "aafef0e64993c3db1eacb7ecb486550cc6b09287e2274e58e74b730fc0783bed",
+    "bytes": 6828,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_studio.c",
+    "sha256": "1310fe77c0b0d23ce3b17bf8ba89e6f685861e397fc6824a8412b763c0a87a69",
+    "bytes": 12656,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_transfer.c",
+    "sha256": "dae66f86324449281c1cbbd150bac8bb7561729b8f47584c1e9a9d5604511991",
+    "bytes": 11244,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_ui.c",
+    "sha256": "a5e635c579f441b3aba0e11689b4acc5ee7411553a895bb65a74c0c20991fe16",
+    "bytes": 48256,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_update.c",
+    "sha256": "1986dbd439024613ea59a42b4dde7e1cf8962d847c82329ad59d401a632212a8",
+    "bytes": 9573,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_usb.c",
+    "sha256": "8b7d6111b3b84fa11d049f3e955ee65c73808e60bc0f5ce7d39c3fc65592d892",
+    "bytes": 12554,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "App\\Src\\terminal_weather.c",
+    "sha256": "34182da9c3bd1ec18c9b08b82e03d01db348422069ea6b73f7fc99cfaab46e9f",
+    "bytes": 12533,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\audio_envelope.c",
+    "sha256": "c15d78fd6b490419cf65e638af10f20f1650b47e4e3ecb25da7365a3bfd48760",
+    "bytes": 788,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\audio_envelope.h",
+    "sha256": "f48e28e2024cdb39c8e3d79f71834c77c37804201089809bcf36b3e40a0c475d",
+    "bytes": 299,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\audio_insight.c",
+    "sha256": "6ffb5f43f29eb88ab59886b302ce051dac8a2cf68c71e3e80f232d9d7604ea84",
+    "bytes": 1692,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\audio_insight.h",
+    "sha256": "d2f8b3799f791e65990bded7d4772ba701be56438f64338fe566452e3ef7eb9e",
+    "bytes": 562,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\boot_ab.c",
+    "sha256": "92c6fc054400c469fbd6a0737bbe25cbb95d9bef6b9be7e0c7b0ffde967c1f5d",
+    "bytes": 3180,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\boot_ab.h",
+    "sha256": "96690a6d1af2e8b7a689a91cdbfd33e22572396a71908caa9c219bdfe048b632",
+    "bytes": 1450,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\boot_install.c",
+    "sha256": "7e43a757c0f9f4dd5daffab4168dae51f83a768401c57e7bdc77c96fa058e954",
+    "bytes": 1419,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\boot_install.h",
+    "sha256": "a605516df50c247af2d6f32f3d97a531243b1d6a248c357d6a33c5434a229d59",
+    "bytes": 513,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\digit_model.c",
+    "sha256": "fe40b70f4b8d3e3a97345ecda5c7cb0526f76e43be38e65a8dba0d7bcc9be189",
+    "bytes": 1742,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\digit_model.h",
+    "sha256": "a6c5a8bc5c20a0d616e0f50e8e29dc744e2e6568843d29f675034aef08683476",
+    "bytes": 376,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\digit_weights.inc",
+    "sha256": "8df97574f570f4c7c36e0e7f8e4f3e956c116fd89513fcff834fb27f646671f9",
+    "bytes": 82166,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\http_stream.c",
+    "sha256": "7539e6b6756ae849db3a6977f7e8bb9427277f0f9ca2e05c30a8175ca1ebc64f",
+    "bytes": 4450,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\http_stream.h",
+    "sha256": "237b52d033943545993627c5b71ce6c4ec7013b2f1b9881ef2a4ed6e99969ea8",
+    "bytes": 527,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\key_mapping.c",
+    "sha256": "fdb65325c0e5ccccfcc6346c72a3334254ec03329f299ced14b08f3bf501019d",
+    "bytes": 2031,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\key_mapping.h",
+    "sha256": "20d783372771cc3079e6846e7dc531cb476fd8ed8511be603e5debb18c0c05ab",
+    "bytes": 146,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\life_core.c",
+    "sha256": "09b8f61e7e0a383a1169647a58cb51dec30f2e15a179ca5dcb88fe3dba2ddf74",
+    "bytes": 5191,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\life_core.h",
+    "sha256": "6b67757bfef89053701ef0871eacbfe5d0c5a39157e6c07981be40b82f24e89a",
+    "bytes": 1075,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\mini_json.c",
+    "sha256": "66f281568c389170efd5051940f6b8c52475883214092cbad7f2e43eb1fd4c4d",
+    "bytes": 7769,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\mini_json.h",
+    "sha256": "dd56b60885667b44f8d6b61daec3cbea86ea8feb38f1a2671e782eca6fddae9c",
+    "bytes": 427,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\pocket_tools.c",
+    "sha256": "4337591443f58fb449b190eca3726af5b72afdb7c7b63830641eb92851a1f4ad",
+    "bytes": 3828,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\pocket_tools.h",
+    "sha256": "8a8c0af930386da154bc865e76e4a0de6581072c97302c21eab65a2e8d0b85e5",
+    "bytes": 505,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\power_policy.c",
+    "sha256": "895ff9cf19e940ab9c92adf72bec57e43fd6412d28740b6968580b592d7c85b9",
+    "bytes": 458,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\power_policy.h",
+    "sha256": "00cceffeec5dc8aedcf018b973490c3f98b88f643568f3218d326738332243a0",
+    "bytes": 397,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\product_watchdog.h",
+    "sha256": "9abedb1f9d0987e7b30eed7f4208875afee5d75558f6b7cf532dbf7403cf8982",
+    "bytes": 1032,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\shortcut_config.c",
+    "sha256": "94f1d25a3521b57b3769cb9f2856da3d54551bc0441d738e2329d78419f3b8d9",
+    "bytes": 1201,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\shortcut_config.h",
+    "sha256": "205b057a602f586244ba2ca0ed3653a832e8ca887455837883f1c2e87c949f2f",
+    "bytes": 309,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\text_reader.c",
+    "sha256": "a4bb96b2745bb430a683178da0d19378c2679b4f701ac4c5f23b578b7633a934",
+    "bytes": 2806,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\text_reader.h",
+    "sha256": "a8debb36f227e5b1c638c75697b7958e73758c0263f918e339dd4beb13ad85a7",
+    "bytes": 157,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\tilt_game.c",
+    "sha256": "862a549a75d3ce0761cc085617bfaed3cb1e95a44502f7cd7cd4662c78d78ba8",
+    "bytes": 748,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\tilt_game.h",
+    "sha256": "152fb089ecb0a107bbd7eb035797942e7e335bfa098bef8d88389029583ce897",
+    "bytes": 210,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\touchpad.c",
+    "sha256": "e84b3c1a23e8026ab0867c481dfb99e96be3518fbb1226ece6c19332e10372b2",
+    "bytes": 2162,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\touchpad.h",
+    "sha256": "b751c6c22b75c1fa3c985f2fbdd4973125698b869d43083da4f099af43a47bd3",
+    "bytes": 504,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\update_format.c",
+    "sha256": "a2dbaa7552580802f47a7613fedc0d57a8fbf86a5443df286f4b8a65ebb64e4d",
+    "bytes": 1755,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\update_format.h",
+    "sha256": "5e246391addc1f7a28f20d0f647e00f0902c7d622f6c22c7ddd1ca4f620752c9",
+    "bytes": 1156,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\update_public_key.bin",
+    "sha256": "3de234c5cef2d76819ac4304f91b4b48cf39c88e28ff0b4f43ace4dbbba8c11e",
+    "bytes": 32,
+    "status": "reference_only_not_migrated"
+  },
+  {
+    "path": "Shared\\update_public_key.h",
+    "sha256": "fa0a699dab7cccee0b469ac5481f066240c5ae0d380a2e4dbf9310bec5c9099a",
+    "bytes": 401,
+    "status": "reference_only_not_migrated"
+  }
+]

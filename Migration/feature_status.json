@@ -1,0 +1,98 @@
+{
+  "complete": false,
+  "software_integration": "implemented_with_host_tests",
+  "hardware_tested": false,
+  "firmware_kind": "integrated_hardware_validation_candidate",
+  "updated_client_date": "2026-10-07",
+  "features": [
+    {
+      "id": "display_touch",
+      "description": "ILI9341硬件SPI DMA、FT6336 I2C DMA、320x16行缓冲、自动/手动横竖屏",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "rtos_architecture",
+      "description": "七任务、单LVGL拥有者、单FatFs拥有者、按值邮箱、跨层接口、优先级继承锁",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "input_power",
+      "description": "按键/编码器、PWM亮度、振动、插电不自动睡眠、AOD/STOP/OFF六任务静默、IWDG",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "storage",
+      "description": "十通道、512字节块、卷代次、超时隔离、双CRC设置/笔记/个人记录、UTF8文件名",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "audio",
+      "description": "ES8388 SAI DMA录放音、WAV、VAD、削波提示、音量、PCM波形",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "cloud",
+      "description": "ESP-AT校时/CA HTTPS、DeepSeek、ASR录音上传、文字确认、有限网页正文",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "weather",
+      "description": "北辰默认、8城市增删/检索、三日预报、最近成功预报双副本离线缓存",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "radio",
+      "description": "可靠消息、语音文件、显式接收窗口、持久化邮件ACK、固件接收",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "usb",
+      "description": "CDC加HID触控板/键盘/数字键盘/媒体键/六快捷键，SD文件助手及电脑通知接口",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "ota",
+      "description": "A/B签名校验、非活动槽安装、断电提交、健康确认/回滚、WiFi或LoRa来源",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "personal",
+      "description": "待办、联系人、场景、统计经验、密钥显式保存、12通知、笔记提醒/附件/撤销",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "applications",
+      "description": "照片/文本阅读、四卡片桌面/宠物/专注、水平仪/倾斜游戏、计算器/转换/日期/电阻/秒表/数字识别",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "measurement",
+      "description": "INA226数值及1Hz CSV、4096点100kHz逻辑采样/CSV、诊断导出",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "sensors",
+      "description": "电量/充电提示、光照、姿态、过期值失效、方向防抖",
+      "status": "integrated_hardware_validation_pending"
+    },
+    {
+      "id": "sd_font",
+      "description": "SD中文字体，320字SRAM缓存，异步字形加载，回调不访问磁盘",
+      "status": "integrated_hardware_validation_pending"
+    }
+  ],
+  "verification_source": "Tests/verification_summary.json",
+  "remaining_acceptance": [
+    "新PCB DMA/音频/USB/SD并发实测",
+    "实际功耗、充电波形和电量估计校准",
+    "用户密钥下TLS/ASR/DeepSeek联调",
+    "两台设备LoRa距离/传输及真实升级回滚验证"
+  ],
+  "compatibility_notes": [
+    "旧裸机应用页面重新组织为四主页面与按需创建子界面",
+    "天气缓存保存最近成功结果，不是所有城市历史数据库；天气由用户主动刷新",
+    "旧私有电脑协议并非全部兼容，使用Tools/device_companion.py",
+    "照片/阅读部分MEDIA调用仍有最多4秒错误等待，尚未证明慢卡时始终流畅",
+    "历史source_inventory仅为迁移前只读源文件清单，不是当前完成状态"
+  ]
+}

@@ -1,0 +1,22 @@
+Project: minimp3 (https://github.com/lieff/minimp3)
+Commit: ea99364f61c14656440e8d77e9c233ccf3124633
+License: CC0 1.0 Universal, see LICENSE.
+Retrieved: 2026-10-29 through the connected GitHub file API.
+
+Local changes in minimp3.h:
+1. MINIMP3_SCRATCH_PTR lets app_mp3_decoder.c supply its aligned scratch.
+   Decoder state, PCM and scratch share one music/recording union in CPU-only CCM.
+   Recording may overwrite that union only while decode is inactive; reset precedes music.
+   MINIMP3_STATIC_SCRATCH and the original stack allocation remain fallback options.
+   The configured decoder remains non-reentrant; only the audio task owns it.
+2. Clear the complete scratch before each decode, including malformed inputs.
+   This avoids retaining stale scratch contents and addresses the initialization
+   concern reported at https://github.com/lieff/minimp3/issues/141.
+   This is a local defensive change, not a claim of upstream issue closure.
+3. Use float suffixes on the two PCM saturation thresholds. The exact values
+   are representable as float; this avoids ARMCC promoting each PCM sample
+   comparison to software double precision on the Cortex-M4F.
+
+Build configuration: MINIMP3_ONLY_MP3, MINIMP3_NO_SIMD, 16-bit PCM.
+Do not move SAI DMA buffers into CCM. Do not call this decoder from UI or ISR.
+The caller owns ID3 parsing, input refill, format policy, EOF draining and files.

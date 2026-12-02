@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/lieff/minimp3",
+  "commit": "ea99364f61c14656440e8d77e9c233ccf3124633",
+  "upstream_lf_sha256": "1a213f9cb22f5e9dca83fae14597cb74943905ab4d5371f242d528b0c84ddb80",
+  "local_lf_sha256": "29eb935fe87f81029280e253c5a9c89852ecbac9c1b14016a6bb203f2e4fa4bf",
+  "verified_local_changes": [
+    "owner-provided scratch or static/stack fallback",
+    "clear scratch each decode",
+    "float saturation constants"
+  ]
+}
